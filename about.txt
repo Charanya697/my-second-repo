@@ -1,0 +1,8 @@
+my name is Charanya 
+i am from BCA-B
+GitHub is a web-based platform for version control and collaboration on software projects. It allows developers to host and manage their code, track changes, and collaborate with others. Key features include:
+
+1. Repositories: Store and manage code.
+2. Version Control: Track changes and manage different versions.
+3. Collaboration: Invite others to contribute and review code.
+4. Open-Source: Share code and contribute to others' projects.
